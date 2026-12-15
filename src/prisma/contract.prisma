@@ -1,0 +1,7 @@
+
+// use prisma-8
+
+model DatabaseCheck {
+  id        Int      @id @default(autoincrement())
+  createdAt DateTime @default(now())
+}
